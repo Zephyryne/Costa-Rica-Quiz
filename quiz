@@ -1,0 +1,10 @@
+{ "Cr": [
+        { "question": "Guess the province", "answer": ["Alajuela", "a"], "image_url": "https://raw.githubusercontent.com/Zephyryne/Costa-Rica-Quiz/refs/heads/main/CR1.png"},
+        { "question": "Guess the province", "answer": ["Cartago", "c"], "image_url": "https://raw.githubusercontent.com/Zephyryne/Costa-Rica-Quiz/refs/heads/main/CR2.png"},
+        { "question": "Guess the province", "answer": ["Guanacaste", "g"], "image_url": "https://raw.githubusercontent.com/Zephyryne/Costa-Rica-Quiz/refs/heads/main/CR3.png"},
+        { "question": "Guess the province", "answer": ["Heredia", "h"], "image_url": "https://raw.githubusercontent.com/Zephyryne/Costa-Rica-Quiz/refs/heads/main/CR4.png"},
+        { "question": "Guess the province", "answer": ["Limón", "l"], "image_url": "https://raw.githubusercontent.com/Zephyryne/Costa-Rica-Quiz/refs/heads/main/CR5.png"},
+        { "question": "Guess the province", "answer": ["Puntarenas", "p"], "image_url": "https://raw.githubusercontent.com/Zephyryne/Costa-Rica-Quiz/refs/heads/main/CR6.png"},
+        { "question": "Guess the province", "answer": ["San José", "sj"], "image_url": "https://raw.githubusercontent.com/Zephyryne/Costa-Rica-Quiz/refs/heads/main/CR7.png"}
+    ]
+}
